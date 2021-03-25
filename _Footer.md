@@ -1,1 +1,1 @@
-[Wiki Home](https://github.com/Redninja106/Commander/wiki)
+[Wiki Homepage](https://github.com/Redninja106/Commander/wiki)
