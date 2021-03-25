@@ -5,7 +5,7 @@ List of builtin commands:
  - [doc](https://github.com/Redninja106/Commander/wiki/Builtin-Commands#Doc)
  - [Exit](https://github.com/Redninja106/Commander/wiki/Builtin-Commands#Exit)
 
-#Say
+# Say
 ```
 filler
 ```
@@ -58,7 +58,7 @@ filler
 filler
 ```
 
-#Help
+# Help
 ```
 filler
 ```
@@ -114,7 +114,7 @@ filler
 filler
 ```
 
-#Doc
+# Doc
 ```
 filler
 ```
@@ -158,7 +158,7 @@ filler
 filler
 ```
 
-#Exit
+# Exit
 ```
 filler
 ```
