@@ -11,3 +11,4 @@
    - [Command Documentation](https://github.com/Redninja106/Commander/wiki/Command-Documentation)
    - [Builtin Commands](https://github.com/Redninja106/Commander/wiki/Builtin-Commands)
    - [Using Multiple Commands To Do Something](https://github.com/Redninja106/Commander/wiki/Using-Multiple-Commands-To-Do-Something)
+   - [Redirecting Output](https://github.com/Redninja106/Commander/wiki/Redirecting-Console-Output)
