@@ -1,7 +1,7 @@
 
 
 ## Table Of Contents 
- - [Homepage](https://github.com/Redninja106/Commander)
+ - [Homepage](https://github.com/Redninja106/Commander/wiki)
  - Basics
    - [What Is A Command?](https://github.com/Redninja106/Commander/wiki/What-is-a-Command)
    - [Services](https://github.com/Redninja106/Commander/wiki/Services)
