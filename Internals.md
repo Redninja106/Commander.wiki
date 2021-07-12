@@ -1,0 +1,1 @@
+The 'Internals' section of the wiki documents the internal structure and makeup of Commander.
